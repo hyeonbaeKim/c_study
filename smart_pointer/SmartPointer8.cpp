@@ -30,7 +30,7 @@ public:
 };
 int main() {
     // 배경 객체 생성 (shared_ptr로 관리)
-    auto map = std::make_shared<Background>("황야의 맵");
+    std::shared_ptr<Background> map = std::make_shared<Background>("황야의 맵");
     {
         Person p1("전사", map);
         Person p2("마법사", map);
