@@ -36,5 +36,5 @@ int main() {
 
     return 0;
     // main 함수가 끝나면 p1, p2가 소멸되면서
-    // 내부의 weapon들도 자동으로 메모리 해제됨
+    // weapon에 소멸자자 delete하지 않아도 내부의 weapon들도 자동으로 메모리 해제됨
 }
