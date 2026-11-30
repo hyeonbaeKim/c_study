@@ -6,7 +6,7 @@
 
 void uniquePointerTest() {
     std::unique_ptr<int> p = std::make_unique<int>(10);
-    //std::unique_ptr<int> p2 = std::(p); 에러
+    //std::unique_ptr<int> p2 = p; 에러
     //std::unique_ptr<int> p3 = std::move(p); //ok 소유권이전
 }
 
