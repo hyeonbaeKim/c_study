@@ -8,25 +8,30 @@
 
 class Car {
 public:
-    Car(std::string carName);
+    explicit Car(std::string carName);
 };
 
 class Engine {
 private:
     int power;
+
 public:
-    Engine(int power);
+    explicit Engine(int power);
 };
 
-class Vehicle : public Engine {
-private:
-    Car car;
-    /*
-     Car car;	Car 객체 자체를 멤버로 소유, 생성자에서 초기화 할 필요
-     Car* car;	Car 객체를 가리키는 포인터, 생성자에서 초기화 할 필요X
-     */
+class Person {
 public:
-    Vehicle(int power, std::string name);
+    explicit Person(std::string name);
+};
+
+class KoreanCar : public Car {
+private:
+    Engine engine;
+    Person* person; // Person 객체를 소유하지 않는 포인터
+
+public:
+    KoreanCar(int power, std::string name, Person* person);
+    Person* getPerson() const;
 };
 
 
