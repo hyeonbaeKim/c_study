@@ -24,8 +24,7 @@ public:
     Person(std::string name, std::shared_ptr<Background> bg)
     : name(name), sharedBg(bg) {}
     void showInfo() {
-        std::cout << name << "가 현재 배경을 참조 중 (참조 횟수: "
-                  << sharedBg.use_count() << ")" << std::endl;
+        std::cout << name << "가 현재 배경을 참조 중 (참조 횟수: " << sharedBg.use_count() << ")" << std::endl;
     }
 };
 int main() {
