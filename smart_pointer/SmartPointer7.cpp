@@ -15,7 +15,7 @@ public:
 class Person {
 private:
     std::string name;
-    std::unique_ptr<Weapon> weapon; // 각 Person만 소유
+    std::unique_ptr<Weapon> weapon; // 각 Person이 unique하게 소유
 
 public:
     // 생성자에서 무기를 유니크 포인터로 초기화
@@ -36,5 +36,5 @@ int main() {
 
     return 0;
     // main 함수가 끝나면 p1, p2가 소멸되면서
-    // weapon에 소멸자자 delete하지 않아도 내부의 weapon들도 자동으로 메모리 해제됨
+    // weapon에 소멸자로 delete하지 않아도 내부의 weapon들도 자동으로 메모리 해제됨
 }
