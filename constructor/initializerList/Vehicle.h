@@ -26,9 +26,9 @@ public:
     ~Person();
 };
 
-class KoreanCar : public Car {
+class KoreanCar : public Car { //KoreanCar는 Car를 소유
 private:
-    Engine engine;
+    Engine engine; //KoreanCar는 Engine을 소유
     Person* person; // 외부 Person 객체를 가리키며 소유하지 않음
 
 public:

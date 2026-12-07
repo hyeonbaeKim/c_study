@@ -25,9 +25,9 @@ Person::~Person() {
     std::cout << "Person 소멸자" << std::endl;
 }
 
-KoreanCar::KoreanCar(int power, std::string name, Person* person)
-    : Car(name), // 부모 클래스는 KoreanCar 생성자 본문보다 먼저 "반드시" 초기화
-      engine(power), // 값으로 소유하는 멤버 객체도 본문에 들어가기 전에 "반드시" 초기화
+KoreanCar::KoreanCar(int enginePower, std::string carName, Person* person)
+    : Car(carName), // 부모 클래스는 KoreanCar 생성자 본문보다 먼저 "반드시" 초기화
+      engine(enginePower), // 값으로 소유하는 멤버 객체도 본문에 들어가기 전에 "반드시" 초기화
       person(nullptr) { // 포인터 멤버는 먼저 nullptr로 초기화
     this->person = person; // main에서 만든 Person의 주소를 생성자 본문에서 저장
     std::cout << "KoreanCar 생성자 완료" << std::endl;
