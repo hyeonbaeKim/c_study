@@ -8,7 +8,7 @@ int main() {
     child->parentMethod(); //child가 Child객체만 포인팅중이지만 Child객체에서 못 찾으면 상속받은 부모클래스로 가서 찾는다.
     child->childMethod(); //child가 Child객체만 포인팅중이라서 Child객체에서 찾은 것.
 
-    //다형성 (부모는 자식을 담을 수 있다.)
+    //다형성 (부모는 자식을 넓은 마음으로 담을 수 있다.)
     Parent* poly = new Child(); //new Child(); 통해 Parent객체+Child객체 생성되고 poly로 Parent객체만 포인팅
     /*
      여기서 poly는 Parent만 알지 Child는 알 수 없어서 Parent에서 못 찾는다고해서 Child로 내려가서 찾을 수 없음

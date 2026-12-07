@@ -14,7 +14,10 @@ int main() {
 
 
     Parent* parent2 = new Parent(); //부모만 만들어진 객체
-    //다운캐스팅2. 런타임오류 피하려면 dynamicCast를 사용해라. 다만 부모클래스에서 virtual키워드가 존재해아함
-    //if (Child* child2 = dynamic_cast<Child*>(parent2)) //parent2가 가리키는게 실제 Child*아니면 null
-    //    child2->childMethod();
+    /*다운캐스팅2. 런타임오류 피하려면 dynamicCast를 사용해라. 다만 부모클래스에서 virtual키워드가 존재해아함
+     dynamic_cast<Child*>(parent2)를 쓰려면 기준이 되는 부모 클래스(Parent)가 다형적 클래스여야 합니다.
+     보통 Parent에 virtual 소멸자를 선언합니다.
+    if (Child* child2 = dynamic_cast<Child*>(parent2)) //parent2가 가리키는게 실제 Child*아니면 null
+        child2->childMethod();
+    */
 }
