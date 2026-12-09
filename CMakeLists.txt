@@ -49,7 +49,16 @@ foreach(cpp IN LISTS _cpps)
             smart_pointer/SmartPointer5.cpp
             smart_pointer/SmartPointer6.cpp
             smart_pointer/SmartPointer7.cpp
-            smart_pointer/SmartPointer8.cpp)
+            smart_pointer/SmartPointer8.cpp
+            poly/ex3/Car.cpp
+            poly/ex3/Car.h
+            poly/ex3/ElectricCar.cpp
+            poly/ex3/ElectricCar.h
+            poly/ex3/GasCar.cpp
+            poly/ex3/GasCar.h
+            poly/ex3/HydrogenCar.cpp
+            poly/ex3/HydrogenCar.h
+            poly/ex3/main.cpp)
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")
