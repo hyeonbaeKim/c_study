@@ -56,16 +56,16 @@ foreach(cpp IN LISTS _cpps)
         list(APPEND _sources "access/acesss1/Parent.cpp")
     endif()
 
-    if(_relative_path STREQUAL "poly/casting/CastingMain0.cpp")
-        list(APPEND _sources "poly/casting/Parent.cpp" "poly/casting/Child.cpp")
+    if(_relative_path STREQUAL "poly/basic/CastingMain0.cpp")
+        list(APPEND _sources "poly/basic/Parent.cpp" "poly/basic/Child.cpp")
     endif()
 
-    if(_relative_path MATCHES "^poly/casting/CastingMain(1|2|4|4_1)\\.cpp$")
-        list(APPEND _sources "poly/casting/Child.cpp")
+    if(_relative_path MATCHES "^poly/basic/CastingMain(1|2|4|4_1)\\.cpp$")
+        list(APPEND _sources "poly/basic/Child.cpp")
     endif()
 
-    if(_relative_path STREQUAL "poly/casting/CastingMain3.cpp")
-        list(APPEND _sources "poly/casting/Parent.cpp" "poly/casting/Child.cpp")
+    if(_relative_path STREQUAL "poly/basic/CastingMain3.cpp")
+        list(APPEND _sources "poly/basic/Parent.cpp" "poly/basic/Child.cpp")
     endif()
 
     if(_relative_path MATCHES "^poly/ex1/AnimalSoundMain[12]\\.cpp$")
@@ -95,6 +95,12 @@ foreach(cpp IN LISTS _cpps)
                 "poly/overriding/Car.cpp"
                 "poly/overriding/ElectricCar.cpp"
                 "poly/overriding/GasCar.cpp")
+    endif()
+
+    if(_relative_path STREQUAL "poly/super1/main.cpp")
+        list(APPEND _sources
+                "poly/super1/Parent.cpp"
+                "poly/super1/Child.cpp")
     endif()
 
     add_executable("${_target}" ${_sources})
