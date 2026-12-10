@@ -46,8 +46,11 @@ foreach(cpp IN LISTS _cpps)
     endif()
 
     set(_sources "${cpp}"
-            poly/ex3/AbstractAnimal.cpp
-            poly/ex3/AbstractAnimal.h)
+            poly/overriding/Parent.cpp
+            poly/overriding/Parent.h
+            poly/overriding/Child.cpp
+            poly/overriding/Child.h
+            poly/overriding/main.cpp)
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")
@@ -87,9 +90,18 @@ foreach(cpp IN LISTS _cpps)
 
     if(_relative_path STREQUAL "poly/ex3/main.cpp")
         list(APPEND _sources
-                "poly/ex3/Car.cpp"
-                "poly/ex3/ElectricCar.cpp"
-                "poly/ex3/GasCar.cpp")
+                "poly/ex3/AbstractAnimal.cpp"
+                "poly/ex3/Cat.cpp"
+                "poly/ex3/Cow.cpp"
+                "poly/ex3/Dog.cpp")
+    endif()
+
+    if(_relative_path STREQUAL "poly/ex4/main.cpp")
+        list(APPEND _sources
+                "poly/ex4/AbstractAnimal.cpp"
+                "poly/ex4/Cat.cpp"
+                "poly/ex4/Cow.cpp"
+                "poly/ex4/Dog.cpp")
     endif()
 
     if(_relative_path STREQUAL "poly/overriding/main.cpp")
