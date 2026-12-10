@@ -45,20 +45,7 @@ foreach(cpp IN LISTS _cpps)
         set(_target "access_Child_Child")
     endif()
 
-    set(_sources "${cpp}"
-            smart_pointer/SmartPointer5.cpp
-            smart_pointer/SmartPointer6.cpp
-            smart_pointer/SmartPointer7.cpp
-            smart_pointer/SmartPointer8.cpp
-            poly/ex3/Car.cpp
-            poly/ex3/Car.h
-            poly/ex3/ElectricCar.cpp
-            poly/ex3/ElectricCar.h
-            poly/ex3/GasCar.cpp
-            poly/ex3/GasCar.h
-            poly/ex3/HydrogenCar.cpp
-            poly/ex3/HydrogenCar.h
-            poly/ex3/main.cpp)
+    set(_sources "${cpp}")
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")
@@ -94,6 +81,20 @@ foreach(cpp IN LISTS _cpps)
                 "poly/ex2/Cat.cpp"
                 "poly/ex2/Dog.cpp"
                 "poly/ex2/Cow.cpp")
+    endif()
+
+    if(_relative_path STREQUAL "poly/ex3/main.cpp")
+        list(APPEND _sources
+                "poly/ex3/Car.cpp"
+                "poly/ex3/ElectricCar.cpp"
+                "poly/ex3/GasCar.cpp")
+    endif()
+
+    if(_relative_path STREQUAL "poly/overriding/main.cpp")
+        list(APPEND _sources
+                "poly/overriding/Car.cpp"
+                "poly/overriding/ElectricCar.cpp"
+                "poly/overriding/GasCar.cpp")
     endif()
 
     add_executable("${_target}" ${_sources})
