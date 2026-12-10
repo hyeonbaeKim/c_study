@@ -22,7 +22,8 @@ public "abstract" class AbstractAnimal { //추상메서드가 1개라도 있는 
 
 /*
  c++에서는 virtual키워드들어가면 순수virtual아닌이상 강제는 아닌데 자식클래스에서 재정의해 이 느낌이네
- java는 virtual키워드 안써도되니까 재정의를 부모클래스보고 잘 모르네 override키워드도 사실 안써도되고
+ java는 virtual키워드 없으니까 재정의를 부모클래스보고 잘 모르네 override키워드도 사실 안써도되고
+ java는 걍 자식클래스에서 강제할때만 abstract 순수추상함수쓴다
  */
 
 class AbstractAnimal {
