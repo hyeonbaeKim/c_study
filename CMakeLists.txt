@@ -45,7 +45,9 @@ foreach(cpp IN LISTS _cpps)
         set(_target "access_Child_Child")
     endif()
 
-    set(_sources "${cpp}")
+    set(_sources "${cpp}"
+            poly/ex3/AbstractAnimal.cpp
+            poly/ex3/AbstractAnimal.h)
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")

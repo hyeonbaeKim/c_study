@@ -13,6 +13,9 @@ dog,cat,cow는 animal을 상속 받는다. 그리고 각각 부모의 sound을 �
 class Animal {
 public:
     virtual void sound(); //sound 메서드를 재정의 할 목적
+    /*
+     c++은 재정의할때 virtual키워드가 필수임
+     */
 };
 
 
