@@ -14,7 +14,9 @@ int main() {
         name.length;       // 배열 원소 수: 2
         name[0].length(); // 첫 번째 문자열 길이: 3
      [C++]
-     배열 원소 수는 std::size(name),
+     std::string name[] = {"kim","lee"};
+     배열 원소 수는 std::size(name) : 2
+     배열의 전체 바이트 sizeof(name) : sizeof(std::string)*2
      각 std::string의 글자 수는 name[i].length()
      */
 

@@ -17,6 +17,7 @@ int main() {
     std::cout << student2Name << " " << student2Age << " "  << student2Grade << std::endl;
 
     /*
+     객체가 없을 때
      student3를 추가하기 위해서는
      student3Name, student3Age, student3Grade 각각의 변수에 값을 할당해줘야함
      (일을 3번 더 해야함)
