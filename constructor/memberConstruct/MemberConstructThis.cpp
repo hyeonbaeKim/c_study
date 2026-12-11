@@ -27,4 +27,5 @@ MemberConstructThis::MemberConstructThis(std::string name, int age, int grade) {
 
 int main() {
     MemberConstructThis* memberConstructThis = new MemberConstructThis("lee",33);
+    MemberConstructThis* memberConstructThis2 = new MemberConstructThis("lee",33,6);
 }
