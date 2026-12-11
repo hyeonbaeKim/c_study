@@ -41,10 +41,6 @@ foreach(cpp IN LISTS _cpps)
 
     string(REGEX REPLACE "\\.cpp$" "" _target "${_relative_path}")
     string(REGEX REPLACE "[^A-Za-z0-9_]" "_" _target "${_target}")
-    if(_relative_path STREQUAL "access/acesss1/Child.cpp")
-        set(_target "access_Child_Child")
-    endif()
-
     set(_sources "${cpp}")
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
@@ -52,7 +48,13 @@ foreach(cpp IN LISTS _cpps)
         list(APPEND _sources "${_source_dir}/${_source_name}.h")
     endif()
 
-    if(_relative_path STREQUAL "access/acesss1/Child.cpp")
+    if(_relative_path STREQUAL "access/acesss1/ChildMain.cpp")
+        list(APPEND _sources
+                "access/acesss1/Child.cpp"
+                "access/acesss1/Parent.cpp")
+    endif()
+
+    if(_relative_path STREQUAL "access/acesss1/ParentMain.cpp")
         list(APPEND _sources "access/acesss1/Parent.cpp")
     endif()
 
