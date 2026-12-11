@@ -10,18 +10,18 @@
  반면 const char* 멤버에 문자열을 대입하면 문자열을 복사하는 게 아니라 주소만 저장합니다.
  그리고 const char*가 가리키는 곳에는 쓸 수 없으므로 strcpy(this->name, name)도 안전하게 할 수 없습니다.
  */
+
 MemberConstruct::MemberConstruct(std::string name, int age, int grade) {
     this->name = name;
     this->age = age;
     this->grade = grade;
-    std::cout << this->name << " " << this->age << " " << this->grade << std::endl;
 }
 
+//생성자 메서드 오버로딩
 MemberConstruct::MemberConstruct(std::string name, int age) {
     this->name = name;
     this->age = age;
     this->grade = 67; //멤버변수는 총3개인데 매개변수로 2개 들어와서 하나는 defualt로
-    std::cout << this->name << " " << this->age << " " << this->grade << std::endl;
 }
 
 int main() {
