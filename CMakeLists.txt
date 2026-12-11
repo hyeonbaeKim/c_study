@@ -45,12 +45,7 @@ foreach(cpp IN LISTS _cpps)
         set(_target "access_Child_Child")
     endif()
 
-    set(_sources "${cpp}"
-            poly/overriding/Parent.cpp
-            poly/overriding/Parent.h
-            poly/overriding/Child.cpp
-            poly/overriding/Child.h
-            poly/overriding/main.cpp)
+    set(_sources "${cpp}")
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")
@@ -106,9 +101,8 @@ foreach(cpp IN LISTS _cpps)
 
     if(_relative_path STREQUAL "poly/overriding/main.cpp")
         list(APPEND _sources
-                "poly/overriding/Car.cpp"
-                "poly/overriding/ElectricCar.cpp"
-                "poly/overriding/GasCar.cpp")
+                "poly/overriding/Parent.cpp"
+                "poly/overriding/Child.cpp")
     endif()
 
     if(_relative_path STREQUAL "poly/super1/main.cpp")
