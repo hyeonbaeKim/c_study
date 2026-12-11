@@ -30,5 +30,5 @@ int main() {
     Ostream cout;
     cout.operator<<(1).operator<<("hello").operator<<(3.14f) << endl;
     //endl()하게되면 void반환이라
-    ////cout.operator<<(1).operator<<("hello").operator<<(3.14f) << void; 와 같음
+    //cout.operator<<(1).operator<<("hello").operator<<(3.14f) << void; 와 같음
 }
