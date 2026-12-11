@@ -12,7 +12,7 @@ private:
     int* m;
 public:
     DeepCopy(int n);
-    DeepCopy(const DeepCopy &deepCopy);
+    DeepCopy(const DeepCopy& deepCopy);
     ~DeepCopy();
 };
 

@@ -12,7 +12,7 @@ private:
     int m;
 public:
     ShallowCopy(int n, int m);
-    ShallowCopy(const ShallowCopy &);
+    ShallowCopy(const ShallowCopy&);
     ~ShallowCopy();
 };
 

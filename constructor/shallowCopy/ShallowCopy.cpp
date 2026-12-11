@@ -13,7 +13,7 @@ ShallowCopy::~ShallowCopy() {
 
 }
 
-ShallowCopy::ShallowCopy(const ShallowCopy &copy) {
+ShallowCopy::ShallowCopy(const ShallowCopy& copy) {
     this->n = copy.n;
     this->m = copy.m;
 }

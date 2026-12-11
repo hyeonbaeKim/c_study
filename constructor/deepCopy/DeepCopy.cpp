@@ -11,7 +11,7 @@ DeepCopy::DeepCopy(int n) {
     }
 }
 
-DeepCopy::DeepCopy(const DeepCopy &deepCopy) {
+DeepCopy::DeepCopy(const DeepCopy& deepCopy) {
     n = deepCopy.n;
     m = new int[n]; //포인터는 복사 할때 메모리 할당이 반드시 필요하다.
     //포인터 복사생성자란 같은 메모리를 참조하는게 아니기 때문
