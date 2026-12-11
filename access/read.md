@@ -18,7 +18,7 @@ public, default만 사용가능
 
 public클래스는 반드시 파일명과 같아야 한다. (하나의 자바 파일에 public클래스는 한개만 사용 가능)
 
-하나의 자바파일에 default클래스는 무한정 사용 가능
+하나의 자바파일에 default클래스는 무한정 사용 가능 -> c++처럼 그냥 class Class { 하게되면 defualt클래스 의미함.
 
 
 
