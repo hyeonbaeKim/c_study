@@ -5,7 +5,7 @@
 #include "String.h"
 #include <stdio.h>
 
-const char* String::getBuffer() const {
+char* String::getBuffer() {
     return buffer;
 }
 

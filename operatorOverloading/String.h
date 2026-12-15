@@ -22,7 +22,7 @@ public:
 
     //앞 const : 반환값을 자바의 final하는것. 즉 반환값을 수정할 수 없음
     //뒤 const : 멤버함수 const로서 이 멤버함수가 멤버변수 수정할 수 없음
-    const char* getBuffer() const;
+    char* getBuffer();
 
     //반환값이 그냥 값임. 왜냐면 *this로 객체자체를 수정하지 않기 위함 ex) a+b+a의 결과로 a+b를해서 a가 a+b가 되면
     //a+b+a = a+b+(a+b)가 되는 것임
