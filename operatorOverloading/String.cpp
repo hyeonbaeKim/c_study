@@ -14,7 +14,7 @@ const char* String::getBuffer() const {
 String String::operator+ (const char* right) {
     String temp = *this; //생성자 string temp(*this);
     //객체타입을 받는 생성자를 안만들었는데 컴파일되는이유는? 컴파일러가 자동적으로 복사생성자 만들어주기 때문
-    //멤버가 포인터가 아니라 배열 (메모리에 박힌)이기 때문에 배열 전체가 복사된다.
+    //"멤버가 포인터가 아니라 배열 (메모리에 박힌)이기 때문에 배열 전체가 복사된다."!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     strcat(temp.buffer,right);
     return temp;
 }
