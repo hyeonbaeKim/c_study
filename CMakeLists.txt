@@ -64,6 +64,12 @@ foreach(cpp IN LISTS _cpps)
                 "extends1/access/child/child.cpp")
     endif()
 
+    if(_relative_path STREQUAL "extends1/ex1/CarMain.cpp")
+        list(APPEND _sources
+                "extends1/ex1/ElectronicCar.cpp"
+                "extends1/ex1/GasCar.cpp")
+    endif()
+
     if(_relative_path STREQUAL "poly/basic/CastingMain0.cpp")
         list(APPEND _sources "poly/basic/Parent.cpp" "poly/basic/Child.cpp")
     endif()
