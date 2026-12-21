@@ -32,7 +32,7 @@ private:
     Person* person; // 외부 Person 객체를 가리키며 소유하지 않음
 
 public:
-    KoreanCar(int enginePower, std::string carName, Person* person);
+    KoreanCar(int enginePower, std::string carName, Person* p);
     ~KoreanCar();
     Person* getPerson() const;
 };
