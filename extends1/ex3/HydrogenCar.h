@@ -1,0 +1,15 @@
+//
+// Created by robin on 2026-12-28.
+//
+
+#ifndef C_STUDY_HYDROGENCAR_H
+#define C_STUDY_HYDROGENCAR_H
+
+
+class HydrogenCar : public Car{
+public:
+    void fillHydrogen();
+};
+
+
+#endif //C_STUDY_HYDROGENCAR_H
