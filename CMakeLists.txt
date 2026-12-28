@@ -41,7 +41,14 @@ foreach(cpp IN LISTS _cpps)
 
     string(REGEX REPLACE "\\.cpp$" "" _target "${_relative_path}")
     string(REGEX REPLACE "[^A-Za-z0-9_]" "_" _target "${_target}")
-    set(_sources "${cpp}")
+    set(_sources "${cpp}"
+            extends1/ex2/Car.cpp
+            extends1/ex2/Car.h
+            extends1/ex2/ElectricCar.cpp
+            extends1/ex2/ElectricCar.h
+            extends1/ex2/GasCar.cpp
+            extends1/ex2/GasCar.h
+            extends1/ex2/main.cpp)
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")
