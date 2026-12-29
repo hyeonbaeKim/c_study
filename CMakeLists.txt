@@ -48,88 +48,22 @@ foreach(cpp IN LISTS _cpps)
         list(APPEND _sources "${_source_dir}/${_source_name}.h")
     endif()
 
-    if(_relative_path STREQUAL "access/acesss1/ChildMain.cpp")
-        list(APPEND _sources
-                "access/acesss1/Child.cpp"
-                "access/acesss1/Parent.cpp")
-    endif()
+    file(GLOB _directory_cpp_sources CONFIGURE_DEPENDS "${_source_dir}/*.cpp")
+    foreach(dependency IN LISTS _directory_cpp_sources)
+        if("${dependency}" STREQUAL "${cpp}")
+            continue()
+        endif()
 
-    if(_relative_path STREQUAL "access/acesss1/ParentMain.cpp")
-        list(APPEND _sources "access/acesss1/Parent.cpp")
-    endif()
+        file(READ "${dependency}" _dependency_contents)
+        if(NOT _dependency_contents MATCHES "(^|[\n\r])[ \t]*(int|auto)[ \t]+main[ \t]*\\(")
+            list(APPEND _sources "${dependency}")
+        endif()
+    endforeach()
 
     if(_relative_path STREQUAL "extends1/access/ExtendsAccessMain.cpp")
         list(APPEND _sources
                 "extends1/access/parent/parent.cpp"
                 "extends1/access/child/child.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "extends1/ex1/CarMain.cpp")
-        list(APPEND _sources
-                "extends1/ex1/ElectronicCar.cpp"
-                "extends1/ex1/GasCar.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "extends1/overriding/main.cpp")
-        list(APPEND _sources
-                "extends1/overriding/Car.cpp"
-                "extends1/overriding/ElectricCar.cpp"
-                "extends1/overriding/GasCar.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/basic/CastingMain0.cpp")
-        list(APPEND _sources "poly/basic/Parent.cpp" "poly/basic/Child.cpp")
-    endif()
-
-    if(_relative_path MATCHES "^poly/basic/CastingMain(1|2|4|4_1)\\.cpp$")
-        list(APPEND _sources "poly/basic/Child.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/basic/CastingMain3.cpp")
-        list(APPEND _sources "poly/basic/Parent.cpp" "poly/basic/Child.cpp")
-    endif()
-
-    if(_relative_path MATCHES "^poly/ex1/AnimalSoundMain[12]\\.cpp$")
-        list(APPEND _sources
-                "poly/ex1/Cat.cpp"
-                "poly/ex1/Dog.cpp"
-                "poly/ex1/Cow.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/ex2/AnimalPolyMain1.cpp")
-        list(APPEND _sources
-                "poly/ex2/Animal.cpp"
-                "poly/ex2/Cat.cpp"
-                "poly/ex2/Dog.cpp"
-                "poly/ex2/Cow.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/ex3/main.cpp")
-        list(APPEND _sources
-                "poly/ex3/AbstractAnimal.cpp"
-                "poly/ex3/Cat.cpp"
-                "poly/ex3/Cow.cpp"
-                "poly/ex3/Dog.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/ex4/main.cpp")
-        list(APPEND _sources
-                "poly/ex4/AbstractAnimal.cpp"
-                "poly/ex4/Cat.cpp"
-                "poly/ex4/Cow.cpp"
-                "poly/ex4/Dog.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/overriding/main.cpp")
-        list(APPEND _sources
-                "poly/overriding/Parent.cpp"
-                "poly/overriding/Child.cpp")
-    endif()
-
-    if(_relative_path STREQUAL "poly/super1/main.cpp")
-        list(APPEND _sources
-                "poly/super1/Parent.cpp"
-                "poly/super1/Child.cpp")
     endif()
 
     add_executable("${_target}" ${_sources})

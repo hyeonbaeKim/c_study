@@ -5,6 +5,7 @@
 #ifndef C_STUDY_HYDROGENCAR_H
 #define C_STUDY_HYDROGENCAR_H
 
+#include "Car.h"
 
 class HydrogenCar : public Car{
 public:
