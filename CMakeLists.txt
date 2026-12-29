@@ -41,23 +41,7 @@ foreach(cpp IN LISTS _cpps)
 
     string(REGEX REPLACE "\\.cpp$" "" _target "${_relative_path}")
     string(REGEX REPLACE "[^A-Za-z0-9_]" "_" _target "${_target}")
-    set(_sources "${cpp}"
-            extends1/ex2/Car.cpp
-            extends1/ex2/Car.h
-            extends1/ex2/ElectricCar.cpp
-            extends1/ex2/ElectricCar.h
-            extends1/ex2/GasCar.cpp
-            extends1/ex2/GasCar.h
-            extends1/ex2/main.cpp
-            extends1/ex3/Car.cpp
-            extends1/ex3/Car.h
-            extends1/ex3/ElectricCar.cpp
-            extends1/ex3/ElectricCar.h
-            extends1/ex3/GasCar.cpp
-            extends1/ex3/GasCar.h
-            extends1/ex3/HydrogenCar.cpp
-            extends1/ex3/HydrogenCar.h
-            extends1/ex3/main.cpp)
+    set(_sources "${cpp}")
     get_filename_component(_source_dir "${cpp}" DIRECTORY)
     get_filename_component(_source_name "${cpp}" NAME_WE)
     if(EXISTS "${_source_dir}/${_source_name}.h")
@@ -84,6 +68,13 @@ foreach(cpp IN LISTS _cpps)
         list(APPEND _sources
                 "extends1/ex1/ElectronicCar.cpp"
                 "extends1/ex1/GasCar.cpp")
+    endif()
+
+    if(_relative_path STREQUAL "extends1/overriding/main.cpp")
+        list(APPEND _sources
+                "extends1/overriding/Car.cpp"
+                "extends1/overriding/ElectricCar.cpp"
+                "extends1/overriding/GasCar.cpp")
     endif()
 
     if(_relative_path STREQUAL "poly/basic/CastingMain0.cpp")
