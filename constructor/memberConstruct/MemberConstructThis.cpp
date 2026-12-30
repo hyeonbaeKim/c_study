@@ -9,7 +9,9 @@
  c++은 java와 다르게 위임생성자를 무조건 멤버 초기화 리스트로 호출한다.
  */
 MemberConstructThis::MemberConstructThis(std::string name, int age)
-    : MemberConstructThis(name, age, 10) {}
+    : MemberConstructThis(name, age, 10) {
+    std::cout << "위임생성자 호출" << std::endl;
+}
 /*
     this.name = name;
     this.age = age; 부분이 중복되서 코드 중복 방지를 위해 this키워드 사용
