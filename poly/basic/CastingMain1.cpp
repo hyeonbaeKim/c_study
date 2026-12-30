@@ -6,6 +6,7 @@ int main() {
     Parent* poly = new Child();
     //poly->childMethod(); 컴파일에러(왜? 위에서 아래로 찾지 못하니까) -> "다운캐스팅"으로 해결할 수 있다.
 
+    //다운캐스팅 (부모는 자식을 담는 그 반대의 경우)
     Child* child = (Child*)poly; //자식은 부모를 담을 수 없으므로 형변환
     //Child* child; 라는 포인터변수가 하나 더 추가되고 그게 poly와 같은 객체를 포인팅함
     //(Child*)poly는 포인터타입변환
