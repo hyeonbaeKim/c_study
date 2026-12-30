@@ -8,3 +8,21 @@
 
 Parent, Child 둘 다 value라는 멤버변수 갖지만 오버라이딩 되지 않아 각각 따로 갖고 있는다.
 Parent, Child 둘 다 method()라는 메서드를 가지고 있다. Child에서 메서드를 오버라이딩 했다.
+
+/*
+자바의 메서드 오버라이딩은 c++의 virtual함수와 완전히 같다.
+c++은 메서드 오버라이딩을 해도 virtual키워드를 붙여줘야하고 그렇지 않으면 그냥 숨기기 된다.
+ex)
+    class Base{
+    public:
+        void show(){}
+    }
+
+    class Derived : public Base{
+        public:
+            void show(){} //virtual void show(){} 아님
+    }
+    
+    Base *b = new Derived();
+    b->show(); //Base의 show출력
+    */
