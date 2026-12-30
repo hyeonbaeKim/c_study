@@ -25,9 +25,9 @@ Person::~Person() {
     std::cout << "Person 소멸자" << std::endl;
 }
 
-KoreanCar::KoreanCar(int enginePower, std::string carName, Person* p)
+KoreanCar::KoreanCar(int enginePower, std::string carName, Person* p) //생성자에서!
     : Car(carName), // 자식생성자에서 부모생성자는 자식생성자 본문보다 먼저 "반드시" 초기화
-      engine(enginePower)  // 값으로 소유하는 멤버 객체도 자식생성자 본문보다 먼저 "반드시" 초기화
+      engine(enginePower)  // 값으로 소유하는 멤버의 생성자도 자식생성자 본문보다 먼저 "반드시" 초기화
 {
     person = p;
 }
