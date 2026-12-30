@@ -8,7 +8,7 @@
 
 class Cat : public Animal {
 public:
-    void sound();
+    void sound() override; //virtual을 override했단 의미
 };
 
 
