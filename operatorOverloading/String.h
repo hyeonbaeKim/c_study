@@ -6,12 +6,14 @@
 #include <cstring>
 
 class String {
-    //외부함수 너는 String클래스 이용해도 좋아.
-    friend String operator+ (const char* left, const String& right);
 private:
     char buffer[100];
 
 public:
+    //외부함수 너는 String클래스 이용해도 좋아.
+    friend String operator+ (const char* left, const String& right);
+
+    //String생성자
     String(const char* str = nullptr) {
         if (str == nullptr) {
             buffer[0] = '\0';
