@@ -5,7 +5,7 @@
 #include "Child.h"
 #include <iostream>
 
-Child::Child(int x, int y, int z) : Parent(x,y,z){ //부모생성자는 반드시 initializer로 호출
+Child::Child(int x, int y, int z) : Parent(x,y,z){ //자식생성자에서 부모생성자는 반드시 initializer로 호출
     privateChild = 0;
     protectedChild  = 0;
     publicChild = 0;
