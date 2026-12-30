@@ -29,8 +29,8 @@ int main() {
     Cat* cat = new Cat();
     Cow* cow = new Cow();
 
-    cat->sound(); //냐옹
-    cat->move(); //동물이 움직입니다.
+    cat->sound(); //cat sound
+    cat->move(); //cat move!
 
     soundAnimal(dog);
     soundAnimal(cat);
