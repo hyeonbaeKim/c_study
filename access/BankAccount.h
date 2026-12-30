@@ -9,18 +9,19 @@
 class BankAccount {
 private:
     int balance;
-public:
+public: //사용자에게 공개되어야 할 기능
     BankAccount();
 
-    //사용자에게 공개되어야 할 기능(입금)
+    //(입금)
     void deposit(int amount);
-    //사용자에게 공개되어야 할 기능(출금)
+    //(출금)
     void withdraw(int amount);
-    //사용자에게 공개되어야 할 기능(잔액확인)
+    //(잔액확인)
     int getBalance();
 
-private:
-    //사용자가 알 필요없는 내부 기능
+private: //사용자가 알 필요없는 내부 기능
+
+    //(유효값인지 확인)
     bool isAmoundValid(int amount);
 };
 
