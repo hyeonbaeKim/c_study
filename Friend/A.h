@@ -10,6 +10,7 @@ private:
     void a_private_func(){}
     int a_private_num;
 
+public:
     friend class B; //class B는 날 사용할 수 있어!
 
     friend void func(); // void func()는 날 사용할 수 있어!
