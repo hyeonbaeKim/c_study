@@ -31,7 +31,7 @@ int main() {
         //Student student = students[i] //멤버변수로 포인터가 없으므로 복사생성자가 멤버별로 잘 수행됌 깊은복사처럼
         std::cout << students[i].name << " " << students[i].age << " " << students[i].grade << std::endl;
     }
-    for (Student student : students) {
+    for (Student student : students) { //for-each문
         std::cout << student.name << " " << student.age << " " << student.grade << std::endl;
     }
 }
