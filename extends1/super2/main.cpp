@@ -14,8 +14,8 @@
 int main() {
  ClassC* classC = new ClassC();
  /*호출은 ClassC의 생성자 호출하지만 실행되는 순서는
- ClassA::ClassA()
- ClassB::ClassB의 생성자 a,b 1020
- ClassC constructor
+       ClassA::ClassA()
+       ClassB::ClassB의 생성자 a,b 1020
+       ClassC constructor
 */
 }
